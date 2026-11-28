@@ -1,15 +1,14 @@
 <h1 align="center">Hi 👋, I'm Nikhil Verma</h1>
-<h3 align="center">A passionate Software Developer Engineer, Aspiring future Entrepreneur from India</h3>
+<h3 align="center">Building with purpose. Engineering for the long term.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nikhil-verma-01&label=Profile%20views&color=0e75b6&style=flat" alt="nikhil-verma-01" /> </p>
 
-- 🌱 I’m currently learning **Finance-Technology(FinTech), React, Backend, SKlearn, Low-Level Design and Neural Network**
+- I build software systems with an emphasis on architecture, reliability, performance, and real-world utility.
 
-- 💬 Ask me about **Entrepreneurship, New Ambitious Technology , Aritifical Intelligence and FinTech**
 
-- 📫 How to reach me **nik.h0ill907@gmail.com**
+- My interests lie at the intersection of software engineering, data infrastructure, artificial intelligence, and financial technology. I approach engineering not merely as a means of writing code, but as a discipline for solving complex problems and building sustainable products.
 
-- ⚡ Fun fact **there is always debate b/w be Specialist or be generalist. a Master of ONE or Jack of all trades but as an enterpreneur which need specialization on the vision which itself generalise thing.**
+-  **I believe engineering and entrepreneurship share a fundamental objective: transforming complex problems into systems that create measurable value.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
